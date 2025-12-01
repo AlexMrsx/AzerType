@@ -1,9 +1,3 @@
-/*********************************************************************************
- * 
- * Ce fichier contient toutes les fonctions nécessaires à l'affichage et à la 
- * fermeture de la popup de partage. 
- * 
- *********************************************************************************/
 
 
 /**
